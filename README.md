@@ -128,6 +128,29 @@ Best Practice documentation steps:
 * Remove unnecessary/commented out code
 * If needed, update git ignore to remove sensitive data 
 
+## Summary
+Implements the `Book` and `Coffee` classes for the Bookstore OOP lab.
+
+## Changes
+- **Book** (`lib/book.py`)
+  - Requires `title` and `page_count` on creation
+  - `page_count` property only accepts integers, otherwise prints
+    "page_count must be an integer"
+  - `turn_page()` prints "Flipping the page...wow, you read fast!"
+- **Coffee** (`lib/coffee.py`)
+  - Requires `size` and `price` on creation
+  - `size` property only accepts Small, Medium, or Large, otherwise prints
+    "size must be Small, Medium, or Large"
+  - `tip()` prints a thank-you message and increases `price` by 1
+- Updated README with usage and a screenshot of passing tests
+
+## Testing
+- Ran `pytest -x testing/book_test.py` and `pytest -x testing/coffee_test.py`
+- All tests pass locally on Python 3.12.3
+
+## Notes
+Ready to merge into `main`.
+
 ## Save your work and push to GitHub
 
 Before you submit your solution, you need to save your progress with git.
