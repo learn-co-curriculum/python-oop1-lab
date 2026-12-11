@@ -1,4 +1,3 @@
-
 class Coffee:
     def __init__(self, size, price):
         # Initialize the coffee size and price
@@ -12,7 +11,7 @@ class Coffee:
 
     @size.setter
     def size(self, value):
-        # Validate the coffee size
+        # Check that the coffee size is valid
         if value in ["Small", "Medium", "Large"]:
             self._size = value
         else:
@@ -20,5 +19,5 @@ class Coffee:
 
     def tip(self):
         # Display a message and increase the coffee price by 1
-        print("This coffee is great, here's a tip!")
+        print("This coffee is great, here’s a tip!")
         self.price += 1
