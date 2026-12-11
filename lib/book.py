@@ -1,4 +1,3 @@
-
 class Book:
     def __init__(self, title, page_count):
         # Initialize the book's title and page count
@@ -12,7 +11,7 @@ class Book:
 
     @page_count.setter
     def page_count(self, value):
-        # Ensure the page count is an integer
+        # Check that the page count is an integer
         if isinstance(value, int):
             self._page_count = value
         else:
