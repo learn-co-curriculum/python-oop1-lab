@@ -144,3 +144,24 @@ Before you submit your solution, you need to save your progress with git.
   * Click on + Create Submission. Connect your repository for this lab.
   * For additional information on submitting assignments in CodeGrade: [Getting Started in Canvas](https://help.codegrade.com/for-students/getting-started/getting-started-in-canvas)
 
+## Bookstore Models
+
+This project models a bookstore using two Python classes.
+
+### Book
+- **Attributes:** `title`, `page_count`
+- `page_count` must be an integer, otherwise it prints "page_count must be an integer".
+- **Method:** `turn_page()` prints "Flipping the page...wow, you read fast!"
+
+### Coffee
+- **Attributes:** `size`, `price`
+- `size` must be Small, Medium, or Large, otherwise it prints "size must be Small, Medium, or Large".
+- **Method:** `tip()` prints "This coffee is great, here's a tip!" and increases the price by 1.
+
+### Running the Tests
+pipenv install
+pipenv shell
+pytest
+
+### Screenshot
+![Passing tests](images/tests-passing.png)
