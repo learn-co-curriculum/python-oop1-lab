@@ -144,3 +144,9 @@ Before you submit your solution, you need to save your progress with git.
   * Click on + Create Submission. Connect your repository for this lab.
   * For additional information on submitting assignments in CodeGrade: [Getting Started in Canvas](https://help.codegrade.com/for-students/getting-started/getting-started-in-canvas)
 
+## Book and Coffee
+
+- `Book` has a title and page count (must be an integer), and can turn a page.
+- `Coffee` has a size (Small, Medium or Large) and a price. `tip()` adds 1 to the price.
+
+![Tests passing](screenshot.png)
