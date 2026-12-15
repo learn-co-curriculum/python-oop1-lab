@@ -1,6 +1,24 @@
 #!/usr/bin/env python3
 
 class Book:
-    pass
+    def __init__(self, title, page_Count):
+        self.title = title
+        self.page_Count = page_Count
+
+    @property
+    def page_count(self):
+        return self._page_count
+
+    @page_count.setter
+    def page_count(self, value):
+        if isinstance(value, int):
+            self.page_count = value
+        else:
+            print("page_count must be an integer")
+
+
+    def turn_Page(self):
+        print("Flipping the page...wow, you read fast!")
+        
     
         
