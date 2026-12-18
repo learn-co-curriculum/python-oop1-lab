@@ -144,3 +144,41 @@ Before you submit your solution, you need to save your progress with git.
   * Click on + Create Submission. Connect your repository for this lab.
   * For additional information on submitting assignments in CodeGrade: [Getting Started in Canvas](https://help.codegrade.com/for-students/getting-started/getting-started-in-canvas)
 
+
+## Completed Implementation
+
+This project implements two Python classes for a bookstore.
+
+### Book class
+
+Implemented in `lib/book.py`.
+
+- Initializes a book with a title and page count.
+- Uses a property setter to ensure page counts are integers.
+- Prints an error message when an invalid page count is assigned.
+- Provides `turn_page()` to display a page-turning message.
+
+### Coffee class
+
+Implemented in `lib/coffee.py`.
+
+- Initializes coffee with a size and price.
+- Accepts only Small, Medium, or Large as valid sizes.
+- Displays an error message for invalid sizes.
+- Provides `tip()` to display a message and increase the coffee price by 1.
+
+### Testing
+
+The project was tested using pytest.
+
+Command:
+
+`python3 -m pytest -v`
+
+Result: **7 tests passed.**
+
+### Screenshot
+
+The screenshot below shows the successful automated test results.
+
+![Successful pytest results](screenshots/bookstore-tests.png)
